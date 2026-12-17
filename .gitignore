@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.env
+# Local database (created automatically on first run)
+backend/*.db
+backend/*.db-journal
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/.env
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
